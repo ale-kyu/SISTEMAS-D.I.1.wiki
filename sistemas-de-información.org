@@ -1,4 +1,4 @@
-Welcome to the SISTEMAS-D.I.1 wiki!
+## Welcome to the SISTEMAS-D.I.1 wiki!
 Un sistema de información es un conjunto de datos vinculados entre sí para la obtención de objetivos empresariales. Ayuda en la gestión y administración de los datos e información que integran una compañía y le dan un uso correcto y óptimo para el mejoramiento de procesos y operaciones internas.
 ![image](https://github.com/ale-kyu/SISTEMAS-D.I.1/assets/134732667/4af9cb8d-ed29-4865-bebc-eab418dd87a0)
 ![Sistemas](https://www.google.com/search?q=SISTEMAS+DE+INFORMACION+REPOSITORIOS&tbm=isch&ved=2ahUKEwjNzMzF5ZP_AhXnmokEHch8ARUQ2-cCegQIABAA&oq=SISTEMAS+DE+INFORMACION+REPOSITORIOS&gs_lcp=CgNpbWcQAzoECCMQJzoHCAAQigUQQzoFCAAQgAQ6BggAEAgQHjoHCAAQGBCABFAAWOkwYME1aABwAHgAgAGSAYgBzQ2SAQQwLjEzmAEAoAEBqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=ghJxZM2DLOe1ptQPyPmFqAE&bih=568&biw=1360#imgrc=JOOtO-SMJ1dLAM)
